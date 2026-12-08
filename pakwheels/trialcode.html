@@ -1,0 +1,550 @@
+<html>
+
+<head>
+    <title>Buy and Sell Cars</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+    <link rel="icon" type="img.png" href="pak logo.png">
+
+    <style>
+        .br {
+            list-style-type: none;
+            display: flex;
+            border-bottom: 1px solid silver;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .br li {
+            padding: 10px;
+            font-size: 130%;
+            margin-left: 20px;
+            color: #434343;
+            cursor: pointer;
+        }
+
+
+        .cars {
+            border: none;
+            flex-direction: column;
+            color: #545454;
+            padding: 4px 10px;
+            font-size: 16px;
+            text-align: center;
+
+            display: flex;
+
+            min-height: 120px;
+            min-width: 130px;
+
+            justify-content: space-evenly;
+            align-items: center;
+
+            background-color: #fff;
+
+            box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+
+            border-radius: 6px;
+
+            cursor: pointer;
+        }
+
+
+        .cars:hover {
+            background-color: #fff;
+            box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.3);
+            font-weight: 700;
+        }
+
+
+
+        .slider-window {
+            width: 100%;
+            overflow: hidden;
+
+            position: relative;
+        }
+
+
+
+        .slider-track {
+            display: flex;
+
+            transition: transform 0.6s ease;
+        }
+
+
+
+        .car-page {
+            min-width: 100%;
+            flex-shrink: 0;
+        }
+
+
+        .r1 {
+            list-style-type: none;
+
+            margin-left: 0;
+            padding: 30px;
+            padding-left: 0;
+
+            display: flex;
+
+            padding-bottom: 0px;
+            margin-bottom: 0px;
+        }
+
+
+        .r1 li {
+            margin: 20px;
+            margin-top: 10px;
+        }
+
+
+
+        .next-button {
+            position: absolute;
+
+            right: 0;
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            width: 45px;
+            height: 45px;
+
+            border: none;
+            border-radius: 50%;
+
+            background-color: white;
+
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+
+            font-size: 25px;
+
+            cursor: pointer;
+
+            z-index: 10;
+        }
+
+
+        .next-button:hover {
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <div style="background-color: #f2f3f3; color: #434343;">
+
+        <div style="margin-left: 10%; margin-right: 10%;">
+
+            <h2 style="padding-top: 30px; padding-bottom: 30px;">
+                Browse Used Cars
+            </h2>
+
+
+
+
+            <ul class="br">
+
+                <li style="padding-left: 0; margin-left: 0;">
+                    Category
+                </li>
+
+                <li>
+                    City
+                </li>
+
+                <li>
+                    Make
+                </li>
+
+                <li>
+                    Model
+                </li>
+
+                <li>
+                    Budget
+                </li>
+
+                <li>
+                    Body Type
+                </li>
+
+            </ul>
+
+
+
+            <div class="slider-window">
+
+
+
+                <div class="slider-track" id="sliderTrack">
+
+
+
+                    <div class="car-page">
+
+
+
+
+                        <ul class="r1">
+
+                            <li style="margin-left: 0; padding-left: 0;">
+                                <button class="cars">
+                                    <img src="sports.svg">
+                                    Sports Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="electric.svg">
+                                    Electric Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="luxury.svg">
+                                    Luxury Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="japanese.svg">
+                                    Japanese Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="auto.svg">
+                                    Automatic Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="old.svg">
+                                    Old Cars
+                                </button>
+                            </li>
+
+                        </ul>
+
+
+
+                        <ul class="r1" style="padding-top: 0px; padding-bottom: 30px;">
+
+                            <li style="margin-left: 0; padding-left: 0;">
+                                <button class="cars">
+                                    <img src="hybrid.svg">
+                                    Hybrid Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="carrydaba.svg">
+                                    Carry Daba
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="7seater.svg">
+                                    7 Seater
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="accedenta.svg">
+                                    Accidental Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="moded.svg">
+                                    Modified Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="smal.svg">
+                                    Small Cars
+                                </button>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+
+
+
+                    <div class="car-page">
+
+
+
+                        <ul class="r1">
+
+                            <li style="margin-left: 0; padding-left: 0;">
+                                <button class="cars">
+                                    <img src="sports.svg">
+                                    Super Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="luxury.svg">
+                                    Family Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="japanese.svg">
+                                    SUV Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="auto.svg">
+                                    Sedan Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="old.svg">
+                                    Hatchback
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="sports.svg">
+                                    Convertible
+                                </button>
+                            </li>
+
+                        </ul>
+
+
+
+
+                        <ul class="r1" style="padding-top: 0px; padding-bottom: 30px;">
+
+                            <li style="margin-left: 0; padding-left: 0;">
+                                <button class="cars">
+                                    <img src="hybrid.svg">
+                                    Coupe Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="carrydaba.svg">
+                                    Pickup Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="7seater.svg">
+                                    Van Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="old.svg">
+                                    Classic Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="sports.svg">
+                                    4x4 Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="luxury.svg">
+                                    Roadsters
+                                </button>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+
+
+
+                    <div class="car-page">
+
+                        <ul class="r1">
+
+                            <li style="margin-left: 0; padding-left: 0;">
+                                <button class="cars">
+                                    <img src="sports.svg">
+                                    Racing Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="electric.svg">
+                                    Green Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="luxury.svg">
+                                    Premium Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="japanese.svg">
+                                    Kei Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="auto.svg">
+                                    Automatic
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="old.svg">
+                                    Vintage Cars
+                                </button>
+                            </li>
+
+                        </ul>
+
+
+                        <ul class="r1" style="padding-top: 0px; padding-bottom: 30px;">
+
+                            <li style="margin-left: 0; padding-left: 0;">
+                                <button class="cars">
+                                    <img src="hybrid.svg">
+                                    Hybrid SUV
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="carrydaba.svg">
+                                    Commercial
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="7seater.svg">
+                                    8 Seater
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="accedenta.svg">
+                                    Damaged Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="moded.svg">
+                                    Tuned Cars
+                                </button>
+                            </li>
+
+                            <li>
+                                <button class="cars">
+                                    <img src="smal.svg">
+                                    Compact Cars
+                                </button>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <button class="next-button" onclick="nextPage()">
+                    .
+                </button>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script>
+
+        let currentPage = 0;
+
+        const sliderTrack = document.getElementById("sliderTrack");
+
+        const totalPages = 3;
+
+
+        function nextPage() {
+
+            currentPage++;
+
+
+
+            if (currentPage >= totalPages) {
+                currentPage = 0;
+            }
+
+
+
+
+            sliderTrack.style.transform =
+                `translateX(-${currentPage * 100}%)`;
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
