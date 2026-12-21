@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Your Ad</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="CSS/AllSTYLE.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f4f7;
+        }
+        h2 {
+            color: #003366;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 100px;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="headeradd">
+        <h1>PakWheels</h1>
+        <p>Post Your Car Advertisement</p>
+    </div>
+
+    <div class="containeradd">
+
+        <h2>Enter Car Details</h2>
+
+        <form onsubmit="alert('ADD SUBMITTED'); return false;">
+
+            <label>Car Make</label>
+            <input type="text" name="make" placeholder="e.g. Toyota" required>
+
+            <label>Car Model</label>
+            <input type="text" name="model" placeholder="e.g. Corolla" required>
+
+            <label>Model Year</label>
+            <input type="text" name="year" placeholder="e.g. 2022" required>
+
+            <label>City</label>
+            <select name="city" required>
+                <option value="" disabled selected>Select City</option>
+                <option>Islamabad</option>
+                <option>Rawalpindi</option>
+                <option>Lahore</option>
+                <option>Karachi</option>
+                <option>Peshawar</option>
+            </select>
+
+            <label>Price (PKR)</label>
+            <input type="text" name="price" placeholder="Enter Price" required>
+
+            <label>Mileage (KM)</label>
+            <input type="text" name="mileage" placeholder="Enter Mileage" required>
+
+            <label>Contact Number</label>
+            <input type="tel" name="phone" placeholder="03XXXXXXXXX" required>
+
+            <label>Car Description</label>
+            <textarea name="description" placeholder="Describe your car..." required></textarea>
+
+            <button type="submit" class="submitadd">Submit Advertisement</button>
+
+        </form>
+
+        <div class="backadd">
+            <a style="color: #003366; text-decoration: none;" href="index.html">← Back to Homepage</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
