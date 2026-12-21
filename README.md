@@ -44,7 +44,7 @@ PakWheels/
 | Detail | Information |
 |---|---|
 | Project Name | PakWheels – Cars of Pakistan |
-| Group Number | 06 |
+| Group Number | 07 |
 | Course | AICT |
 | Institution | Institute of Space Technology (IST) |
 | Project Type | Web Development |
