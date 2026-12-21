@@ -13,8 +13,8 @@
 | Role | Name | Registration Number |
 |---|---|---|
 | Group Leader | **Noor Ali** | 261401034 |
-| Member | **Hajra** | 261401020 |
-| Member | **Hashir** | 261401021 |
+| Member | **Hajra** | 261401015 |
+| Member | **Hashir** | 261401016 |
 
 ## 🛠️ Technologies Used
 
